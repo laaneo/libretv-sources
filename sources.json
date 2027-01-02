@@ -1,10 +1,10 @@
 {
-  "name": "LibreTV 自动源列表（2027-01-01 23:17 UTC 实测）",
+  "name": "LibreTV 自动源列表（2027-01-02 15:59 UTC 实测）",
   "version": 3,
   "sources": [
     {
       "name": "乐播",
-      "url": "https://lbapi9.com/api.php/provide/vod/",
+      "url": "https://lbapi9.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -40,21 +40,6 @@
     {
       "name": "🎬暴风",
       "url": "https://bfzy2.tv/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "🎬量子",
-      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "🎬量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "量子資源",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "isAdult": false
     },
     {
@@ -298,8 +283,23 @@
       "isAdult": false
     },
     {
+      "name": "量子資源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "isAdult": false
+    },
+    {
       "name": "🎬优质",
       "url": "https://api.yzzy-api.com/inc/apijson.php",
+      "isAdult": false
+    },
+    {
+      "name": "🎬量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "🎬量子",
+      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -308,8 +308,8 @@
       "isAdult": true
     },
     {
-      "name": "老色X",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/",
+      "name": "-老色逼-",
+      "url": "https://apilsbzy1.com/api.php/provide/vod",
       "isAdult": true
     },
     {
